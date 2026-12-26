@@ -72,7 +72,23 @@ Launcher ligero y cliente nativo de **Gemini** para **TicWatch Pro 5** y **TicWa
    adb -s IP:PUERTO install -r -g TicLauncherW6-v1.0.0.apk
    ```
 5. Sigue los **pasos 2 y 3 de la sección de Gemini** arriba para habilitar el micrófono y cargar tu clave.
-6. En el reloj, ve a **Ajustes → General → Botón lateral** y asigna **TicLauncher W6** al botón superior para abrirlo con 1 toque. *(La corona central sigue volviendo a la carátula y deslizar desde la izquierda cierra el launcher).*
+6. Asigna **TicLauncher W6** al botón secundario siguiendo la sección siguiente.
+
+---
+
+## Cómo asignar TicLauncher W6 al botón secundario (recomendado)
+
+En los **TicWatch Pro 5 / Atlas**, el botón principal (corona giratoria) se encarga de volver a la carátula principal y el **botón secundario (superior)** es personalizable. Así conservas el comportamiento nativo de la corona y abres el launcher con 1 toque:
+
+1. En el reloj, abre **Ajustes** (*Settings*).
+2. Ve a **General** → **Botón lateral** (*General* → *Side button* / *Customize hardware buttons*).
+3. Selecciona el **botón superior** (*Top button* / *Secondary button*).
+4. Elige **TicLauncher W6** en la lista de aplicaciones.
+5. **Listo:**
+   * Al pulsar el **botón secundario** se abre **TicLauncher W6**.
+   * Al pulsar la **corona central** o **deslizar desde la izquierda** regresas a la carátula principal.
+
+> **Nota:** Si el menú de tu reloj no muestra la opción en *General*, revisa **Ajustes → Personalización → Botones** (*Settings → Personalization → Hardware buttons*).
 
 ---
 
