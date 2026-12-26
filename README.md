@@ -69,7 +69,7 @@ Launcher ligero y cliente nativo de **Gemini** para **TicWatch Pro 5** y **TicWa
 4. Conecta e instala el APK descargado desde **Releases**:
    ```powershell
    adb connect IP:PUERTO
-   adb -s IP:PUERTO install -r -g TicLauncherW6-v1.0.0.apk
+   adb -s IP:PUERTO install -r -g TicLauncherW6-v1.1.1.apk
    ```
 5. Sigue los **pasos 2 y 3 de la sección de Gemini** arriba para habilitar el micrófono y cargar tu clave.
 6. Asigna **TicLauncher W6** al botón secundario siguiendo la sección siguiente.
